@@ -1,5 +1,7 @@
-# SebastiÃ¡n RamÃ­rez
+# ECO-SYS Firmware Inventory Service
 
-![ SebastiÃ¡n RamÃ­rez ](https://github.com/tiangolo.png?size=200)
+**Domain:** Firmware, operating systems, and binaries
 
-GitHub profile: https://github.com/tiangolo
+**Project concept:** Improve inventory, validation, integrity checks, diagnostics, and lifecycle management for system artifacts.
+
+**Status:** Concept repository for the ECO-SYS ecosystem. This repository does not yet claim a production implementation.
