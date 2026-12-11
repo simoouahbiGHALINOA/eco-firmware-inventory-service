@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-firmware-inventory-service",
+  "iv": "vMSytmsPI2p90LPn",
+  "authTag": "a7udcykJ7LKtWgMz_GKgIA",
+  "ciphertext": "hr5WvEspnBo0ld-vr0v3Xp33CtkZL5E2dx1x5wENgoAbcwwTZ1wkkWtN4yoLMzu6eDsV-ZIkieeBtd_wAY_H4XTMdgI0wFAT23xD8vnnPTCSTEuO1boPsXheqKXJNhuH6T8WBc3PFq18hn_KKFpbhD6BVSwMkkeqSd6hQwNfMpVqjzGVaO6O1seNfKrcGPEMFptKPSS-AdWqJQcX2aUKZ833bs4u6_T0ROycSTDiyd6dxnP8v21saTc32kH1-ua--SgTE88kqD9_5QF138mvv9epgG1P6WELaHnGxPjbZIzk230PZJvQaURVSSNOKaYp1f36tlfQuvEaC4-C9FAEEzSaxZ_wi1VesZwW3-IjJ2MpWNhfqxJKBR5okZG_ARlbqs5MhTxhZTZ8C6p1bV4KEkhBCpU9alO0y4zNmakabrZzn7Yu0bwsxGUUR1I1CqWJ5bDldMp3Djats6v0-by5krLNMoIXKwRYgQHeUlaYdVDDsOwOxNONeAPMzL55BTtWO2Jg5DdewvxdwM8XU0LoPMCZUh87ErqcIsv7KnIUY_cQgEyb6M2M9orOP8qqgf7rsK8OhHUCsjmdNqJAQpBQIsqFIq3sdqQfMrltZUBWTLwvSViyJc3LRPHGtXcTZSLkGaefka0AW9ng9uiuECkhIEyEbpynbBGNF8kstddUtm0bTec2o4p6htGGF2KcduTE4A3qq0X1-Z4pJSlH3B7xgxK7X7GxlZXpyCMWsYT5bDiH6l7SkkiKfVOJodHqutKXoI48mxJSNbhzRtDY9H1L-w",
+  "encryptedAt": "2026-12-11T07:26:28.561Z"
+}
