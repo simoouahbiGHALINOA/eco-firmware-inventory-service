@@ -58,3 +58,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-firmware-inventory-service) | [README](https://github.com/simoouahbiGHALINOA/eco-firmware-inventory-service#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-firmware-inventory-service/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🌿 Project and live website
+
+**Firmware Inventory Service** - Firmware Inventory Service is an ECO-SYS project concept for Firmware, operating systems, and binaries, documented in a dedicated repository.
+
+🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-firmware-inventory-service/](https://simoouahbighalinoa.github.io/eco-firmware-inventory-service/)
+
+🌍 This repository is part of ECO-SYS. Developers, researchers, educators, and community members are invited to explore the project, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+
+✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
